@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="GLM-5.3 Orca Checkpoint Qualification on RTX PRO 6000 Blackwell"></p>
+
 # GLM-5.3-Flash: Orca checkpoint qualification
 
 An independent test of the Orca abliterated FP8 and NVFP4 checkpoints on **four RTX PRO 6000 Blackwell 96 GB GPUs**. The questions are straightforward: how much does the model change, which tasks still work, and what does it take to serve the checkpoint correctly?
